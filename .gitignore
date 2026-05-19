@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Telegram Sessions
+*.session
+*.session-journal
+
+# Project Specific
+.env
+movies.json
+index.html
+tg_stream_cache/
+webm_output/
+movies/
+
+# OS
+.DS_Store
+Thumbs.db
